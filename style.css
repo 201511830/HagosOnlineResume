@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container{
+    width: 80%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.header{
+    background: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header p{
+    font-size: 18px;
+}
+
+.content{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.left{
+    width: 35%;
+    background: #f0f0f0;
+    padding: 30px;
+}
+
+.right{
+    width: 65%;
+    padding: 30px;
+}
+
+h2{
+    margin-bottom: 15px;
+    color: #1e3a5f;
+    border-bottom: 2px solid #1e3a5f;
+    padding-bottom: 5px;
+}
+
+ul{
+    list-style: none;
+}
+
+ul li{
+    margin-bottom: 10px;
+}
+
+.section{
+    margin-bottom: 30px;
+}
+
+.skills span{
+    display: inline-block;
+    background: #1e3a5f;
+    color: white;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.quote{
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #1e3a5f;
+    color: white;
+}
+
+@media(max-width: 768px){
+    .left,
+    .right{
+        width: 100%;
+    }
+}
